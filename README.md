@@ -10,7 +10,7 @@
 * Toilet Paper https://www.bumboo.eco/ (bamboom toilet paper, which is more sustainable than paper. For paper use https://uk.whogivesacrap.org/)
 
 # Kitchen
-* Washing Capsules https://nl.smolproducts.com/
+* Washing Capsules https://smolproducts.com/
 
 # Groceries
 * Ethical Superstore https://www.ethicalsuperstore.com/
