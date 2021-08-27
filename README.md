@@ -16,7 +16,7 @@
 * Ethical Superstore https://www.ethicalsuperstore.com/
 
 # Household Utilities
-* Octopus Energy share.octopus.energy/blue-loris-13 (use my referral code we each get £100 for free)
+* Octopus Energy https://share.octopus.energy/blue-loris-13 (use my referral code we each get £100 for free)
 
 # General Sustainable (contains large companies)
 * Easy way to donate to good charities https://www.effectivealtruism.org/
