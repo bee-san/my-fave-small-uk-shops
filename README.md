@@ -18,6 +18,9 @@
 # Household Utilities
 * Octopus Energy https://share.octopus.energy/blue-loris-13 (use my referral code we each get £100 for free)
 
+# Banking
+* https://monzo.com ;) 
+
 # General Sustainable (contains large companies)
 * Easy way to donate to good charities https://www.effectivealtruism.org/
 Fun fact: I calculated my carbon footprint with https://www.carbonfootprint.com/calculator.aspx , by donating £3 / month to green charities (via effective altruism) I can offset my footprint. I donate a lot more than that, so my life is carbon positive!
