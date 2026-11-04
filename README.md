@@ -1,5 +1,7 @@
 # Favourite small & large sustainable shops in the UK
 
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+
 # Chocolate and Gifts
 * Vegan Chocolate https://www.cheekynilla.com/
 
